@@ -6,8 +6,8 @@ public class AgeValidator
 
     public bool IsAdult(DateOnly birthDate, DateOnly today)
     {
-        int age = today.Year - birthDate.Year;
+        var adultCutOffDate = today.AddYears(-AdultAge);
 
-        return age >= AdultAge;
+        return birthDate <= adultCutOffDate;
     }
 }

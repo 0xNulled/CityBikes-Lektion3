@@ -16,3 +16,17 @@ Vi hade testat för något som inte ska vara enligt speccen, och om det inte mä
 
 
 https://github.com/0xNulled/CityBikes-Lektion3
+
+# Övning 2
+
+## Varför är 60 och 61 sekunder bättre testvärden än 30 och 90?
+
+Eftersom dem är gränsvärden mellan sista sekunden av en minut och första sekunden på en ny påbörjad minut. 30 och 90 är mitt innuti
+
+## Vad skiljer ett gränsvärde från ett vanligt värde i en ekvivalensklass?
+
+Ett gränsvärde är ett värde på en gräns av det vi testar. tillexempel gräns mellan en gammal minut och en ny minut. 
+
+## Hur kan ett test som är grönt ändå inte skydda mot fel? Ge ett exempel från PriceCalculator.
+
+Om testet inte testar beteendet (har något som är alltid sant) eller är inkorrekt implementerat har du grönt men inget testas
